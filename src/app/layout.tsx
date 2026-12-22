@@ -17,9 +17,10 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ramsagar-portfolio-beige.vercel.app"),
   title: "Ramsagar Yadav — Python Developer & Aspiring Data Analyst",
   description:
-    "Portfolio of Ramsagar Yadav, a 3rd-Year B.Tech Computer Science & Engineering student in Lucknow, India building real-world web applications, machine learning models, and automated Python systems.",
+    "B.Tech CSE (3rd Year) student building real-world web applications, machine learning models, and automated Python systems.",
   keywords: [
     "Ramsagar Yadav",
     "Python Developer",
@@ -30,6 +31,28 @@ export const metadata: Metadata = {
     "B.Tech CSE",
     "Lucknow",
   ],
+  openGraph: {
+    title: "Ramsagar Yadav — Python Developer & Aspiring Data Analyst",
+    description:
+      "B.Tech CSE (3rd Year) student building real-world web applications, machine learning models, and automated Python systems.",
+    url: "https://ramsagar-portfolio-beige.vercel.app",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Ramsagar Yadav Portfolio",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ramsagar Yadav — Python Developer & Aspiring Data Analyst",
+    description:
+      "B.Tech CSE (3rd Year) student building real-world web applications, machine learning models, and automated Python systems.",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function RootLayout({
